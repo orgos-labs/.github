@@ -10,7 +10,7 @@ Orbit is a family of business apps for organisations in Thailand, in Thai and En
 
 ## How it fits together
 
-- **Any app can come first.** Each has its own installer and works fully without the others.
+- **Any app can come first.** Each works fully without the others.
 - **Apps help each other when they can.** If one is missing, the rest carry on.
 - **Your data stays yours.** Each app keeps its own data, on your computer or your server.
 
@@ -36,12 +36,8 @@ Orbit is a family of business apps for organisations in Thailand, in Thai and En
 
 All fifteen apps work today, but there is no public download yet.
 
-## Repositories
+## Where to find it
 
-| Repository | What it holds |
-|---|---|
-| [orbit](https://github.com/orgos-labs/orbit) | The website, the icons and the base that installs and runs the apps |
-| [orbit-server](https://github.com/orgos-labs/orbit-server) | Runs Orbit on an organisation's own server, with a page to manage it |
-| [kit](https://github.com/orgos-labs/kit) | Shared code for every app: records, sign-in, events and design |
+The website and every download are in [orbit](https://github.com/orgos-labs/orbit). Report problems and ideas there.
 
-Every app has a repository of its own. InvoiceOS and WorkflowOS are open to read. The others are private for now.
+Orbit and all its apps are free to use, at home and at work. They are not open source, so their code is private.
