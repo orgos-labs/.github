@@ -2,7 +2,7 @@
 
 Orbit is a family of business apps for organisations in Thailand, in Thai and English. They run on your own server, and people open them in a browser with one sign-in. Turn on the ones you need, such as InvoiceOS.
 
-ชุดแอปธุรกิจสำหรับองค์กรในประเทศไทย ทำงานบนเซิร์ฟเวอร์ขององค์กรเอง เปิดเฉพาะแอปที่ต้องใช้ ทุกคนเข้าใช้ผ่านเบราว์เซอร์ด้วยบัญชีเดียว
+ชุดแอปธุรกิจสำหรับองค์กรในประเทศไทย ทำงานบนเซิร์ฟเวอร์ขององค์กรเอง เปิดเฉพาะแอปที่ต้องใช้ เข้าใช้ผ่านเบราว์เซอร์ เข้าสู่ระบบครั้งเดียวก็ใช้ได้ทุกแอป
 
 [See all apps at orbit.mawin.dev](https://orbit.mawin.dev)
 
