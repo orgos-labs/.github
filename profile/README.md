@@ -34,7 +34,7 @@ Orbit is a family of business apps for organisations in Thailand, in Thai and En
 | <img src="https://orbit.mawin.dev/icons/compliance.svg" width="28" height="28" alt=""> | [ComplianceOS](https://orbit.mawin.dev/compliance/) | Incidents, audits, risks and fixes |
 | <img src="https://orbit.mawin.dev/icons/analytics.svg" width="28" height="28" alt=""> | [AnalyticsOS](https://orbit.mawin.dev/analytics/) | Reports, dashboards and KPIs |
 
-There is no public download yet.
+See how to get it on [the website](https://orbit.mawin.dev/#start).
 
 ## Where to find it
 
